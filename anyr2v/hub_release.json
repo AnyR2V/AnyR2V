@@ -1,0 +1,85 @@
+{
+  "version": "v0.3.0",
+  "namespace": null,
+  "repositories": {
+    "dataset": "R2V360-Demo",
+    "model": "AnyR2V-EMA"
+  },
+  "revisions": {
+    "dataset": "v0.3.0",
+    "model": "v0.3.0"
+  },
+  "clip": {
+    "filename": "053_dense.zip",
+    "bytes": 154318269,
+    "sha256": "9bf451f93ce9c5695fc6cd742ea7a163b8bae12b649e94e190eb27c0c96efe83",
+    "manifest_sha256": "7a046abecace016b160484e5933d43db3ef844821edc3ede598350d0a4e1728b",
+    "files": 36,
+    "unpacked_bytes": 154439061
+  },
+  "tracked20": {
+    "filename": "056_id20_seg01.zip",
+    "bytes": 104052527,
+    "sha256": "7cd74a5afd019125590d648ce29254fc8d8ec9a900c7909bcc5bb791750818c0",
+    "manifest_sha256": "444016dfda7e0dffcf59475a9cf6722c3a8eb2685c12e7cdf31d984bf3708916",
+    "files": 29,
+    "unpacked_bytes": 104050556
+  },
+  "tracked9": {
+    "filename": "056_id9_seg01.zip",
+    "bytes": 103862297,
+    "sha256": "9c10942f02737d08cf044ddf2d290a53cd005472ec4e895e959133ee0d8f7ad0",
+    "manifest_sha256": "2705b766930ad5314257bbd8e081dfb5b9c5b2c77547c60000c1a2432083e378",
+    "files": 29,
+    "unpacked_bytes": 103860392
+  },
+  "scene": {
+    "filename": "053_scene.zip",
+    "bytes": 489023069,
+    "sha256": "1b87e666b2d53d4e6e619025668f31330e18be2f7a190c9c3319fc4e522ae147",
+    "manifest_sha256": "1b8590d3301f6bf88bf1560222c33a9b40e0ebae7906f80fdc69f247e79a6f37",
+    "files": 294,
+    "unpacked_bytes": 823940621
+  },
+  "weights_archive": {
+    "filename": "AnyR2V-EMA.zip",
+    "bytes": 6069821369,
+    "sha256": "0e44fe3badbe11b535b3e483917ac684a751d714693d8ec97d8eebde5578ee7c",
+    "files": 5,
+    "unpacked_bytes": 9553626359,
+    "parts": [
+      {
+        "filename": "AnyR2V-EMA.zip.001",
+        "bytes": 3034910684,
+        "sha256": "e597127ca3d9e6d0e77fadf8364340d2cf9ec6edf80bd420cb91a813207d51d8"
+      },
+      {
+        "filename": "AnyR2V-EMA.zip.002",
+        "bytes": 3034910685,
+        "sha256": "ab9b599ac520ca5081e00728b435aa46734b4d4dd25cd2cb689d584ce633f6e8"
+      }
+    ]
+  },
+  "weights": {
+    "manifest.json": {
+      "bytes": 488,
+      "sha256": "1e26c230026f8f7526a9031890668fd3498afc1341b4ad2b87daa23b69b18c09"
+    },
+    "model/.metadata": {
+      "bytes": 203648,
+      "sha256": "110868355982717abbe69e9edf718cf0dedbf065c2a360612026ca73dd45a4d0"
+    },
+    "model/__0_0.distcp": {
+      "bytes": 9553343013,
+      "sha256": "73a67647ba6745642ca8e47a0c6d8e3f5c989667061e7a14e353d46e6f6f785c"
+    },
+    "NOTICE.txt": {
+      "bytes": 205,
+      "sha256": "72850f2f18204a1e8dfee1ef3baa5db0cc3f8d69c5fdaa02ec3806f8859ee969"
+    },
+    "NVIDIA-Open-Model-License.pdf": {
+      "bytes": 79005,
+      "sha256": "4d2fb590aa9b30c47f2058bff17291df7fa2aa0c1bd775a20703da9bb267cfab"
+    }
+  }
+}

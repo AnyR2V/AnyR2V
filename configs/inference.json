@@ -1,0 +1,22 @@
+{
+  "weights": "EMA",
+  "context_parallel_size": 8,
+  "num_views": 7,
+  "frames_per_view": 29,
+  "resolution_hw": [
+    720,
+    1280
+  ],
+  "fps": 10,
+  "num_steps": 35,
+  "guidance": 7,
+  "control_weight": 1,
+  "initialization_seed": 42,
+  "noise_seed": 1,
+  "num_conditioning_frames": 0,
+  "condition_channel_order": [
+    "layout",
+    "appearance",
+    "depth"
+  ]
+}

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying AnyR2V manuscript when using this software."
+title: "Beyond Vehicle-Centric Data: Scaling Autonomous Driving through Roadside-to-Vehicle Generation"
+type: software
+version: 0.3.0
+license: Apache-2.0
+authors:
+  - family-names: Zhang
+    given-names: Yichen
+  - family-names: Wang
+    given-names: Zihan
+  - family-names: Chen
+    given-names: Hao
+  - family-names: Huang
+    given-names: Runyi
+  - family-names: Zong
+    given-names: Ruixue
+  - family-names: Wang
+    given-names: Jing
+  - family-names: Mao
+    given-names: Yunong
+  - family-names: He
+    given-names: Lei
+  - family-names: Li
+    given-names: Keqiang

@@ -1,0 +1,48 @@
+{
+  "scene_id": "056",
+  "target": {
+    "type": "tracked",
+    "id": 20,
+    "label": "Suv"
+  },
+  "road_times_ms": [
+    1743584163329,
+    1743584163467,
+    1743584163612,
+    1743584163742,
+    1743584163879,
+    1743584164017,
+    1743584164154,
+    1743584164297,
+    1743584164441,
+    1743584164577,
+    1743584164714,
+    1743584164848,
+    1743584164997,
+    1743584165135,
+    1743584165273,
+    1743584165409,
+    1743584165548,
+    1743584165683,
+    1743584165828,
+    1743584165957,
+    1743584166095,
+    1743584166231,
+    1743584166367,
+    1743584166504,
+    1743584166641,
+    1743584166776,
+    1743584166916,
+    1743584167046,
+    1743584167182
+  ],
+  "captions": [
+    "The video is captured from a camera mounted on a car. The camera is facing forward. Front wide view. The ego vehicle is traveling from south to north. Northern Chinese suburban intersection captured in early spring. Clear daytime conditions with bright blue sky and soft natural sunlight casting gentle shadows. Wide multi-lane asphalt road surface in good condition with crisp white lane markings, directional arrows, and crosswalk patterns. Beige and tan colored high-rise residential apartment buildings line both sides of the street, typical of Chinese suburban architecture. Rows of bare deciduous trees with leafless branches stand along the sidewalks, characteristic of late winter to early spring season. White painted metal safety railings separate the road from pedestrian areas. Green traffic signals mounted on overhead poles with directional signs. Street lamp posts visible along the road. Occasional mixed traffic including sedans, SUVs, buses, trucks, and non-motorized road users such as pedestrians, cyclists, and electric tricycles. Clean urban environment with well-maintained infrastructure.",
+    "The video is captured from a camera mounted on a car. The camera is facing to the right. ",
+    "The video is captured from a camera mounted on a car. The camera is facing the rear right side. ",
+    "The video is captured from a camera mounted on a car. The camera is facing backwards. ",
+    "The video is captured from a camera mounted on a car. The camera is facing the rear left side. ",
+    "The video is captured from a camera mounted on a car. The camera is facing to the left. ",
+    "The video is captured from a telephoto camera mounted on a car. The camera is facing forward. "
+  ]
+}
